@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "abullah.hotspot",
+  "name": "Hotspot",
+  "version": "1.2.0",
+  "author": "abullah",
+  "description": "One-click Wi-Fi hotspot for Omarchy — share ethernet or Wi-Fi",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Panel.qml" },
+  "barWidget": {
+    "displayName": "Hotspot",
+    "description": "Share your internet as a hotspot from the bar",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

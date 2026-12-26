@@ -1,0 +1,8 @@
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.abullah.create-ap") {
+        if (subject.isInGroup("sudo") || subject.isInGroup("wheel") || subject.local || subject.active) {
+            return polkit.Result.YES;
+        }
+        return polkit.Result.AUTH_ADMIN;
+    }
+});

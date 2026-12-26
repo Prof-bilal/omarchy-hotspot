@@ -1,0 +1,54 @@
+{
+  "bar.tooltip": "Wi-Fi hotspot — click to manage",
+  "bar.tooltipOn": "Hotspot \"%1\" is on — click to manage",
+
+  "panel.title": "Hotspot",
+  "panel.checking": "Checking…",
+  "panel.off": "Off",
+  "panel.on": "Sharing \"%1\"",
+  "panel.via": "Internet via %1",
+  "panel.viaWifi": "Wi-Fi",
+  "panel.viaEthernet": "Ethernet",
+  "panel.viaOther": "wired",
+  "panel.ethernetReady": "Ethernet is ready — Wi-Fi will become the hotspot.",
+  "panel.wifiShareReady": "Wi-Fi share ready — this computer stays online; phones get the same internet.",
+  "panel.ethernetMissing": "Plug in ethernet (or USB phone tether) first. This Wi-Fi card cannot stay online and broadcast a hotspot at the same time.",
+
+  "panel.noUpstream": "No internet connection found — connect first.",
+  "panel.wifiUpstream": "Your internet is on Wi-Fi, and this driver cannot share it as a hotspot. Plug in ethernet/USB tether, or enable the concurrent Wi-Fi driver.",
+  "panel.noWifi": "No Wi-Fi card found for the hotspot.",
+  "panel.noWifiDevice": "No Wi-Fi card available to broadcast.",
+  "panel.wifiOff": "Wi-Fi is off — turn it on to share your connection.",
+  "panel.willDisconnect": "Starting will disconnect this computer from Wi-Fi. Ethernet keeps carrying the internet.",
+  "panel.errChannelMismatch": "Hotspot band must match the Wi-Fi network you are on: %1",
+
+  "panel.ssid": "Network name",
+  "panel.ssidPlaceholder": "e.g. my-pc",
+  "panel.password": "Password",
+  "panel.passwordPlaceholder": "at least 8 characters",
+  "panel.generate": "Generate a random password",
+  "panel.reveal": "Show password",
+  "panel.hidePassword": "Hide password",
+  "panel.band": "Band",
+  "panel.bandAuto": "Auto (2.4 GHz)",
+  "panel.band24": "2.4 GHz",
+  "panel.band5": "5 GHz",
+
+  "panel.clientsTitle": "Connected devices",
+  "panel.clients": {
+    "one": "%1 device connected",
+    "other": "%1 devices connected"
+  },
+
+  "panel.start": "Start sharing",
+  "panel.stop": "Stop sharing",
+  "panel.working": "Working…",
+  "panel.needSsid": "Enter a network name first.",
+  "panel.needPassword": "Password must be at least 8 characters.",
+  "panel.errBadSsid": "Network name must be 1–32 bytes.",
+  "panel.errBadPassword": "Password must be 8–63 characters.",
+  "panel.errAlreadyOn": "The hotspot is already on.",
+  "panel.errNo5ghz": "5 GHz is not available on this Wi-Fi card — pick 2.4 GHz or Auto.",
+  "panel.errNoChannel": "No usable Wi-Fi channel found for the hotspot.",
+  "panel.errStart": "Couldn't start the hotspot: %1"
+}
