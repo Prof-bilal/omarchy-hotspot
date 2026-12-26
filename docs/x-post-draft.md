@@ -16,7 +16,7 @@ git clone https://github.com/Prof-bilal/omarchy-hotspot
 cd omarchy-hotspot && ./scripts/install.sh
 ```
 
-Attach: `docs/assets/bar.png` (and optionally `hotspot-widget.png`).
+Attach: `docs/assets/hotspot-panel.png` (and optionally `docs/assets/bar.png`).
 
 ---
 

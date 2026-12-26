@@ -7,11 +7,11 @@
 One-click Wi‑Fi hotspot for [Omarchy](https://omarchy.org/) — a bar widget that shares this computer’s internet with phones and laptops.
 
 <p align="center">
-  <img src="docs/assets/bar.png" alt="Omarchy top bar with Hotspot widget installed" width="100%"/>
+  <img src="docs/assets/hotspot-panel.png" alt="Omarchy Hotspot panel — Wi-Fi share ready" width="420"/>
 </p>
 
 <p align="center">
-  <img src="docs/assets/hotspot-widget.png" alt="Hotspot bar icon close-up" width="64"/>
+  <img src="docs/assets/bar.png" alt="Omarchy top bar with Hotspot widget installed" width="100%"/>
 </p>
 
 **Stay on Wi‑Fi and share at the same time** when your card supports concurrent AP+STA — or share over ethernet / USB tether on almost any machine.
